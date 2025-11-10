@@ -232,4 +232,4 @@ Web 前端: http://localhost:8088
 - 邮箱：<REDACTED_EMAIL>
 - 项目地址：https://github.com/zhang1024fan/deviops.git
 #### 加群
-![alt text](assets/微信2.png)
+![alt text](assets/微信123.png)
